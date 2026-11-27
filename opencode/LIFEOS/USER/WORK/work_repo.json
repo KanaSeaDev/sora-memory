@@ -1,0 +1,10 @@
+{
+  "$schema_version": 1,
+  "repo": "KanaSeaDev/fwebsite",
+  "privacy": {
+    "verified_private": true,
+    "verified_at": "2026-08-14T21:41:11.170Z",
+    "visibility": "private",
+    "verification_command": "gh api repos/KanaSeaDev/fwebsite --jq .visibility"
+  }
+}

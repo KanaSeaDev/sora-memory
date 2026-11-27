@@ -1,0 +1,28 @@
+﻿# Dependencies (reinstall after restore)
+node_modules/
+bun.lock.bak
+
+# Secrets / credentials (never commit)
+.env
+.env.*
+service.json
+*.salt
+CONFIG/CREDENTIALS/*.json
+CONFIG/CREDENTIALS/*.key
+CONFIG/CREDENTIALS/*.token
+
+# Machine-specific runtime state
+MEMORY/STATE/
+MEMORY/OBSERVABILITY/
+*.log
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+.next/
+dist/
+build/
+out/
+*.node
+*.dll
+*.exe

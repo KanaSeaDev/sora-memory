@@ -1,0 +1,12 @@
+# LifeOS Work System config (opencode)
+# Repo binding lives in work_repo.json (SetWorkRepo is the sanctioned write path).
+
+WORK:
+  KANBAN_COLUMNS:
+    - Queued
+    - Blocked
+    - In-Progress
+    - In-Review
+    - Complete
+  POLL_INTERVAL_SECONDS: 60
+  AGENT_LABEL: "Agent:Sora"

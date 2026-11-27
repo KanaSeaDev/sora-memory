@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-08-14T21:21:46.161Z",
+  "dimensions": {
+    "health": {
+      "pct": 0,
+      "tbd_count": 5,
+      "last_updated": "2026-01-01",
+      "source_file": "CURRENT_STATE/HEALTH.md"
+    },
+    "money": {
+      "pct": 0,
+      "tbd_count": 5,
+      "last_updated": "2026-01-01",
+      "source_file": "CURRENT_STATE/MONEY.md"
+    },
+    "freedom": {
+      "pct": 0,
+      "tbd_count": 4,
+      "last_updated": "2026-01-01",
+      "source_file": "CURRENT_STATE/FREEDOM.md"
+    },
+    "creative": {
+      "pct": 0,
+      "tbd_count": 4,
+      "last_updated": "2026-01-01",
+      "source_file": "CURRENT_STATE/CREATIVE.md"
+    },
+    "relationships": {
+      "pct": 0,
+      "tbd_count": 4,
+      "last_updated": "2026-01-01",
+      "source_file": "CURRENT_STATE/RELATIONSHIPS.md"
+    },
+    "rhythms": {
+      "pct": 0,
+      "tbd_count": 4,
+      "last_updated": "2026-01-01",
+      "source_file": "CURRENT_STATE/RHYTHMS.md"
+    },
+    "infrastructure": {
+      "pct": 0,
+      "tbd_count": 5,
+      "last_updated": "2026-01-01",
+      "source_file": "CURRENT_STATE/INFRASTRUCTURE.md"
+    }
+  }
+}
